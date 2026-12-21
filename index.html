@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="ZynoxDev — Roblox scripter and game systems developer.">
+  <title>ZynoxDev | Roblox Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ZynoxDev home"><span class="brand-mark">Z</span><span>Zynox<span class="brand-muted">Dev</span></span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#work">My work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-contact" href="#contact">Let's talk <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> ROBLOX DEVELOPER PORTFOLIO</div>
+        <h1>Hey, I'm<br><span class="gradient-text">ZynoxDev.</span></h1>
+        <p class="hero-subtitle">I build Roblox systems that make games more fun, polished, and engaging.</p>
+        <p class="hero-description">From interactive shops and admin tools to progression systems, I turn game ideas into working experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+          <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> SCRIPTING · GAME SYSTEMS · ROBLOX STUDIO</div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="art-glow"></div>
+        <div class="art-frame">
+          <img src="assets/zynoxdev-avatar.webp" alt="ZynoxDev Roblox avatar artwork">
+          <div class="art-tag"><span class="tag-pulse"></span> Building something new</div>
+        </div>
+        <span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span>
+        <span class="art-cross cross-one">+</span><span class="art-cross cross-two">+</span>
+      </div>
+      <div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-kicker reveal">01 / ABOUT ME</div>
+      <div class="about-grid">
+        <h2 class="reveal">Turning ideas<br>into <span class="gradient-text">gameplay.</span></h2>
+        <div class="about-copy reveal">
+          <p>I'm <strong>ZynoxDev</strong>, a Roblox developer focused on scripting useful and engaging game systems.</p>
+          <p>I enjoy building features such as shops, chat commands, admin panels, leaderboards, and progression systems. I'm always learning, improving, and working on new ideas.</p>
+          <div class="skill-row"><span>ROBLOX LUA</span><span>UI SYSTEMS</span><span>GAMEPLAY LOGIC</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker reveal">02 / SELECTED WORK</div>
+          <h2 class="reveal">Systems I've <span class="gradient-text">built.</span></h2>
+        </div>
+        <p class="section-intro reveal">A few examples of Roblox systems I've worked on. More projects will be added here over time.</p>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card reveal" data-video="autoclicker-shop.mp4">
+          <div class="video-shell">
+            <video controls preload="metadata" playsinline aria-label="Autoclicker Shop demonstration">
+              <source src="videos/autoclicker-shop.mp4" type="video/mp4">
+            </video>
+            <div class="video-placeholder"><span class="play-symbol">▶</span><span>VIDEO COMING SOON</span></div>
+          </div>
+          <div class="project-meta"><span class="project-number">01</span><span class="project-type">SHOP SYSTEM</span></div>
+          <h3>Autoclicker Shop</h3>
+          <p>A shop system for purchasing and equipping autoclickers.</p>
+        </article>
+
+        <article class="project-card reveal" data-video="chat-commands.mp4">
+          <div class="video-shell">
+            <video controls preload="metadata" playsinline aria-label="Chat Commands demonstration">
+              <source src="videos/chat-commands.mp4" type="video/mp4">
+            </video>
+            <div class="video-placeholder"><span class="play-symbol">▶</span><span>VIDEO COMING SOON</span></div>
+          </div>
+          <div class="project-meta"><span class="project-number">02</span><span class="project-type">CHAT SYSTEM</span></div>
+          <h3>Chat Commands</h3>
+          <p>Custom chat commands for quick in-game actions.</p>
+        </article>
+
+        <article class="project-card reveal" data-video="basic-admin-panel.mp4">
+          <div class="video-shell">
+            <video controls preload="metadata" playsinline aria-label="Basic Admin Panel demonstration">
+              <source src="videos/basic-admin-panel.mp4" type="video/mp4">
+            </video>
+            <div class="video-placeholder"><span class="play-symbol">▶</span><span>VIDEO COMING SOON</span></div>
+          </div>
+          <div class="project-meta"><span class="project-number">03</span><span class="project-type">ADMIN TOOL</span></div>
+          <h3>Basic Admin Panel</h3>
+          <p>A simple admin interface for managing in-game actions.</p>
+        </article>
+
+        <article class="project-card reveal" data-video="leaderboard-jumppower-popup.mp4">
+          <div class="video-shell">
+            <video controls preload="metadata" playsinline aria-label="Leaderboard and JumpPower Popup demonstration">
+              <source src="videos/leaderboard-jumppower-popup.mp4" type="video/mp4">
+            </video>
+            <div class="video-placeholder"><span class="play-symbol">▶</span><span>VIDEO COMING SOON</span></div>
+          </div>
+          <div class="project-meta"><span class="project-number">04</span><span class="project-type">PLAYER UI</span></div>
+          <h3>Leaderboard &amp; JumpPower Popup</h3>
+          <p>Player stats displayed with a popup when JumpPower is gained.</p>
+        </article>
+
+        <article class="project-card reveal" data-video="rebirth-system.mp4">
+          <div class="video-shell">
+            <video controls preload="metadata" playsinline aria-label="Rebirth System demonstration">
+              <source src="videos/rebirth-system.mp4" type="video/mp4">
+            </video>
+            <div class="video-placeholder"><span class="play-symbol">▶</span><span>VIDEO COMING SOON</span></div>
+          </div>
+          <div class="project-meta"><span class="project-number">05</span><span class="project-type">PROGRESSION</span></div>
+          <h3>Rebirth System</h3>
+          <p>A progression feature that rewards players with stronger multipliers.</p>
+        </article>
+      </div>
+      <p class="video-tip"><span>TIP</span> Add a video to the <code>videos</code> folder using the exact filename shown in the setup guide. The matching project card will display it automatically.</p>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="section-kicker reveal">03 / CONTACT</div>
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <p class="contact-overline">HAVE A PROJECT IN MIND?</p>
+          <h2>Let's build<br><span class="gradient-text">something cool.</span></h2>
+          <p>For Roblox scripting commissions or project enquiries, reach out to me on Discord.</p>
+        </div>
+        <a class="discord-card" href="https://discord.com/app" target="_blank" rel="noopener noreferrer" id="discordLink" aria-label="Discord contact Zynox2811">
+          <img src="assets/zynoxdev-avatar.webp" alt="ZynoxDev profile avatar" class="discord-avatar">
+          <div class="discord-info"><span class="discord-label">FIND ME ON DISCORD</span><strong>zynox2811</strong></div>
+          <span class="discord-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" role="img"><path d="M19.7 5.4a18.2 18.2 0 0 0-4.5-1.4l-.6 1.2a16.8 16.8 0 0 0-5.1 0l-.6-1.2a18.2 18.2 0 0 0-4.5 1.4C1.6 9.6.8 13.7 1.2 17.8a18.4 18.4 0 0 0 5.5 2.8l1.2-2a11.8 11.8 0 0 1-1.9-.9l.5-.4a13.1 13.1 0 0 0 11 0l.5.4a11.8 11.8 0 0 1-1.9.9l1.2 2a18.4 18.4 0 0 0 5.5-2.8c.5-4.8-.8-8.8-3.1-12.4ZM8.7 14.8c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Zm6.6 0c-1.1 0-2-1-2-2.2s.9-2.2 2-2.2 2 1 2 2.2-.9 2.2-2 2.2Z"/></svg>
+          </span>
+          <span class="discord-arrow">↗</span>
+        </a>
+        <button class="copy-discord" id="copyDiscord" type="button">COPY USERNAME <span>⧉</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">Z</span><span>Zynox<span class="brand-muted">Dev</span></span></a><span>© <span id="year"></span> ZynoxDev. Built with purpose.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Discord username copied</div>
+  <script src="js/script.js"></script>
+</body>
+</html>
